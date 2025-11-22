@@ -22,9 +22,11 @@ func main() {
 
 	// Create application with options
 	err := wails.Run(&options.App{
-		Title:  "Knight-XHTTP",
+		Title:  "Knight-XHTTP VPN",
 		Width:  1024,
 		Height: 768,
+		MinWidth: 800,
+		MinHeight: 600,
 		AssetServer: &assetserver.Options{
 			Assets: assets,
 		},
@@ -35,11 +37,26 @@ func main() {
 			app,
 			xrayCore,
 		},
+		// Windows specific options
 		Windows: &windows.Options{
 			WebviewIsTransparent: false,
 			WindowIsTranslucent:  false,
 			DisableWindowIcon:    false,
+			// Native window decorations (not browser-like)
+			Theme: windows.SystemDefault,
 		},
+		// Enable frameless window for modern look (optional)
+		Frameless: false,
+
+		// Start centered on screen
+		StartHidden: false,
+
+		// Hide from taskbar when minimized (for system tray)
+		HideWindowOnClose: false,
+
+		// Enable fullscreen capability
+		Fullscreen: false,
+
 	})
 
 	if err != nil {

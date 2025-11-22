@@ -34,24 +34,36 @@
 **Step 1: Install Server on VPS**
 ```bash
 ssh root@YOUR_VPS_IP
+# English version:
 wget -O install.sh https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install.sh
+# Russian version (Русская версия):
+wget -O install.sh https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install-ru.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
 
-**Step 2: Download Client**
+**Step 2: Choose Your Client**
+
+**Option A: AmneziaVPN (Recommended - Easy Setup!)**
+- ✅ Free & Open Source
+- ✅ Supports VLESS + XHTTP + Reality
+- ✅ Available for ALL platforms (Windows, macOS, Linux, Android, iOS)
+- ✅ Russian language support
+- Download: https://amnezia.org/en/downloads
+
+**Option B: Knight-XHTTP Client (In Development)**
 - [Windows](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-windows.exe)
 - [Linux](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-linux)
 - [macOS (Intel)](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-amd64)
 - [macOS (Apple Silicon)](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-arm64)
 
 **Step 3: Connect**
-1. Open Knight-XHTTP client
-2. Import connection string from server
+1. Install AmneziaVPN or Knight-XHTTP client
+2. Import connection string/QR code from server
 3. Click "Connect"
 4. Enjoy secure browsing! 🎉
 
-**See [QUICKSTART.md](QUICKSTART.md) for detailed instructions.**
+**See [QUICKSTART.md](QUICKSTART.md) or [БЫСТРЫЙ-СТАРТ.md](БЫСТРЫЙ-СТАРТ.md) (Russian) for detailed instructions.**
 
 ## 📚 Documentation
 
