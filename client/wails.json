@@ -1,0 +1,26 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Knight-XHTTP",
+  "outputfilename": "knight-xhttp",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev": "npm run dev",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:34115",
+  "author": {
+    "name": "Knight-XHTTP Team",
+    "email": "support@knight-xhttp.com"
+  },
+  "info": {
+    "companyName": "Knight-XHTTP",
+    "productName": "Knight-XHTTP VPN Client",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright 2024",
+    "comments": "Secure VPN solution based on VLESS + XHTTP"
+  },
+  "wailsjsdir": "./frontend",
+  "assetdir": "./frontend/dist",
+  "reloaddirs": "frontend/src",
+  "build:dir": "./build",
+  "nsisType": "multiple"
+}
