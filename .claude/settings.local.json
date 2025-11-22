@@ -3,7 +3,8 @@
     "allow": [
       "Bash(nul)",
       "Bash(dir /s /b *.sh *.go *.md *.json 2)",
-      "Bash(findstr:*)"
+      "Bash(findstr:*)",
+      "Bash(ssh root@darkmage:*)"
     ],
     "deny": [],
     "ask": []

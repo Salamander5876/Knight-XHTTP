@@ -186,7 +186,7 @@ configure_xray() {
         "decryption": "none"
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "splithttp",
         "security": "reality",
         "realitySettings": {
           "show": false,
@@ -202,12 +202,9 @@ configure_xray() {
             ""
           ]
         },
-        "xhttpSettings": {
-          "mode": "auto",
-          "host": "${DEST_SITE}",
+        "splithttpSettings": {
           "path": "/",
-          "keepAlivePeriod": 300,
-          "noGRPCHeader": false
+          "host": "${DEST_SITE}"
         }
       },
       "sniffing": {
@@ -259,7 +256,7 @@ EOF
   "server_port": ${PORT},
   "uuid": "${UUID}",
   "protocol": "vless",
-  "network": "xhttp",
+  "network": "splithttp",
   "security": "reality",
   "reality": {
     "public_key": "${PUBLIC_KEY}",
@@ -267,8 +264,7 @@ EOF
     "server_name": "${DEST_SITE}",
     "fingerprint": "chrome"
   },
-  "xhttp": {
-    "mode": "auto",
+  "splithttp": {
     "host": "${DEST_SITE}",
     "path": "/"
   }
@@ -316,7 +312,7 @@ EOF
               ]
             },
             "streamSettings": {
-              "network": "xhttp",
+              "network": "splithttp",
               "security": "reality",
               "realitySettings": {
                 "show": false,
@@ -325,8 +321,7 @@ EOF
                 "publicKey": "${PUBLIC_KEY}",
                 "shortId": "${SHORT_ID}"
               },
-              "xhttpSettings": {
-                "mode": "auto",
+              "splithttpSettings": {
                 "host": "${DEST_SITE}",
                 "path": "/"
               }
@@ -341,8 +336,8 @@ EOF
 }
 EOF
 
-    # Генерация строки подключения
-    local CONNECTION_STRING="vless://${UUID}@${SERVER_IP}:${PORT}?encryption=none&security=reality&sni=${DEST_SITE}&fp=chrome&pbk=${PUBLIC_KEY}&sid=${SHORT_ID}&type=xhttp&host=${DEST_SITE}&path=%2F#Knight-XHTTP"
+    # Генерация строки подключения (используем splithttp - это новое название xhttp)
+    local CONNECTION_STRING="vless://${UUID}@${SERVER_IP}:${PORT}?encryption=none&security=reality&sni=${DEST_SITE}&fp=chrome&pbk=${PUBLIC_KEY}&sid=${SHORT_ID}&type=splithttp&host=${DEST_SITE}&path=%2F#Knight-XHTTP"
 
     # Сохранение информации о подключении
     cat > /root/knight-xhttp-info.txt <<EOF
