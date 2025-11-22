@@ -81,7 +81,7 @@ Choose based on your needs:
 ssh root@YOUR_VPS_IP
 
 # Download and run installer
-wget https://raw.githubusercontent.com/yourusername/knight-xhttp/main/server/scripts/install.sh
+wget https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install.sh
 chmod +x install.sh
 ./install.sh
 
@@ -574,9 +574,9 @@ vrrp_instance VI_1 {
 ## Support & Help
 
 For deployment assistance:
-- GitHub Issues: https://github.com/yourusername/knight-xhttp/issues
-- Email: support@knight-xhttp.com
-- Documentation: https://knight-xhttp.com/docs
+- GitHub Issues: https://github.com/Salamander5876/Knight-XHTTP/issues
+- Discussions: https://github.com/Salamander5876/Knight-XHTTP/discussions
+- Documentation: https://github.com/Salamander5876/Knight-XHTTP/wiki
 
 ---
 

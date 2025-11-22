@@ -467,7 +467,7 @@ If issues persist:
    - Logs
 
 2. **Search existing issues**:
-   https://github.com/yourusername/knight-xhttp/issues
+   https://github.com/Salamander5876/Knight-XHTTP/issues
 
 3. **Create new issue** with:
    - Clear description
@@ -477,8 +477,7 @@ If issues persist:
    - System information
 
 4. **Community support**:
-   - Discord: https://discord.gg/knight-xhttp
-   - Telegram: https://t.me/knight_xhttp
+   - Discussions: https://github.com/Salamander5876/Knight-XHTTP/discussions
 
 ## Preventive Measures
 
@@ -524,4 +523,4 @@ Monitor script checks:
 
 ---
 
-**Still having issues?** Contact support: support@knight-xhttp.com
+**Still having issues?** Open an issue: https://github.com/Salamander5876/Knight-XHTTP/issues

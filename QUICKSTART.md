@@ -26,7 +26,7 @@ ssh root@YOUR_VPS_IP
 ### 2. Run Installation Script
 
 ```bash
-wget -O install.sh https://raw.githubusercontent.com/yourusername/knight-xhttp/main/server/scripts/install.sh
+wget -O install.sh https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -47,7 +47,7 @@ Connection info is saved to `/root/knight-xhttp-info.txt`
 ### Windows
 
 1. **Download**
-   - Get latest release: [knight-xhttp-windows.exe](https://github.com/yourusername/knight-xhttp/releases)
+   - Get latest release: [knight-xhttp-windows.exe](https://github.com/Salamander5876/Knight-XHTTP/releases)
 
 2. **Install**
    - Run the installer
@@ -60,7 +60,7 @@ Connection info is saved to `/root/knight-xhttp-info.txt`
 
 ```bash
 # Download
-wget https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-linux-amd64.tar.gz
+wget https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-linux-amd64.tar.gz
 
 # Extract
 tar -xzf knight-xhttp-linux-amd64.tar.gz
@@ -75,8 +75,8 @@ chmod +x knight-xhttp
 ### macOS
 
 1. Download DMG for your Mac:
-   - [Intel](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-darwin-amd64.dmg)
-   - [Apple Silicon](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-darwin-arm64.dmg)
+   - [Intel](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-amd64.dmg)
+   - [Apple Silicon](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-arm64.dmg)
 
 2. Open DMG and drag to Applications
 
@@ -253,9 +253,8 @@ Import the same `vless://` connection string.
 
 ## 💬 Get Help
 
-- **GitHub Issues**: https://github.com/yourusername/knight-xhttp/issues
-- **Documentation**: https://github.com/yourusername/knight-xhttp/wiki
-- **Email**: support@knight-xhttp.com
+- **GitHub Issues**: https://github.com/Salamander5876/Knight-XHTTP/issues
+- **Documentation**: https://github.com/Salamander5876/Knight-XHTTP/wiki
 
 ## 🎉 You're All Set!
 

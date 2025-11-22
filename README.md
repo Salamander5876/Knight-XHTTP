@@ -34,16 +34,16 @@
 **Step 1: Install Server on VPS**
 ```bash
 ssh root@YOUR_VPS_IP
-wget -O install.sh https://raw.githubusercontent.com/yourusername/knight-xhttp/main/server/scripts/install.sh
+wget -O install.sh https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
 
 **Step 2: Download Client**
-- [Windows](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-windows.exe)
-- [Linux](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-linux)
-- [macOS (Intel)](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-darwin-amd64)
-- [macOS (Apple Silicon)](https://github.com/yourusername/knight-xhttp/releases/latest/download/knight-xhttp-darwin-arm64)
+- [Windows](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-windows.exe)
+- [Linux](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-linux)
+- [macOS (Intel)](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-amd64)
+- [macOS (Apple Silicon)](https://github.com/Salamander5876/Knight-XHTTP/releases/latest/download/knight-xhttp-darwin-arm64)
 
 **Step 3: Connect**
 1. Open Knight-XHTTP client
@@ -173,9 +173,8 @@ Built with:
 ## 📞 Support
 
 - 📖 **Documentation**: [Read the docs](docs/)
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/yourusername/knight-xhttp/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/knight-xhttp/discussions)
-- 📧 **Email**: support@knight-xhttp.com
+- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/Salamander5876/Knight-XHTTP/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/Salamander5876/Knight-XHTTP/discussions)
 
 ## ⚠️ Disclaimer
 

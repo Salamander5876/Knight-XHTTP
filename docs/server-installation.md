@@ -13,7 +13,7 @@
 The fastest way to install Knight-XHTTP server:
 
 ```bash
-wget -O install.sh https://raw.githubusercontent.com/yourusername/knight-xhttp/main/server/scripts/install.sh
+wget -O install.sh https://raw.githubusercontent.com/Salamander5876/Knight-XHTTP/main/server/scripts/install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
@@ -235,5 +235,5 @@ sudo ./manage.sh
 ## Support
 
 For issues and questions:
-- GitHub Issues: https://github.com/yourusername/knight-xhttp/issues
-- Documentation: https://github.com/yourusername/knight-xhttp/wiki
+- GitHub Issues: https://github.com/Salamander5876/Knight-XHTTP/issues
+- Documentation: https://github.com/Salamander5876/Knight-XHTTP/wiki

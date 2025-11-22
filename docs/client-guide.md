@@ -4,7 +4,7 @@
 
 ### Windows
 
-1. Download `knight-xhttp-windows-amd64.exe` from [Releases](https://github.com/yourusername/knight-xhttp/releases)
+1. Download `knight-xhttp-windows-amd64.exe` from [Releases](https://github.com/Salamander5876/Knight-XHTTP/releases)
 2. Run the installer
 3. Follow installation wizard
 4. Launch Knight-XHTTP from Start Menu
@@ -13,7 +13,7 @@
 
 ```bash
 # Download and extract
-wget https://github.com/yourusername/knight-xhttp/releases/download/v1.0.0/knight-xhttp-linux-amd64.tar.gz
+wget https://github.com/Salamander5876/Knight-XHTTP/releases/download/v1.0.0/knight-xhttp-linux-amd64.tar.gz
 tar -xzf knight-xhttp-linux-amd64.tar.gz
 
 # Make executable
@@ -305,7 +305,6 @@ A: Check your VPS provider's ToS. Configure split tunneling to route only torren
 
 ## Support
 
-- **Documentation**: https://knight-xhttp.com/docs
-- **GitHub Issues**: https://github.com/yourusername/knight-xhttp/issues
-- **Community**: https://discord.gg/knight-xhttp
-- **Email**: support@knight-xhttp.com
+- **Documentation**: https://github.com/Salamander5876/Knight-XHTTP/wiki
+- **GitHub Issues**: https://github.com/Salamander5876/Knight-XHTTP/issues
+- **Community**: https://github.com/Salamander5876/Knight-XHTTP/discussions
